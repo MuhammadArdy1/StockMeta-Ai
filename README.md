@@ -2,7 +2,7 @@
 StockMeta AI — Browser-based image captioning
 
 HOW TO USE
-1. Upload the StockMeta_AI_V3 folder contents to Cloudflare Pages.
+1. Upload the StockMeta_AI_V3 folder content to github
 2. Ensure index.html is at the root of the deployed site.
 3. Open the website, upload an image, choose 5–49 tags, and tap Analyze image.
 
